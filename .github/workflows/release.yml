@@ -76,7 +76,7 @@ jobs:
           path: dist
           pattern: rsc-*
           merge-multiple: true
-      - uses: sigstore/cosign-installer@v4.1.3
+      - uses: sigstore/cosign-installer@v4.1.4
       - name: Checksums
         run: cd dist && sha256sum -c *.sha256
       - name: Sign
