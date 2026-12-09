@@ -33,6 +33,8 @@ pub fn backoff_ms() -> u64 {
 /// reqwest client builder with rustls' ring provider installed. Build every HTTP client through this.
 pub fn http_builder() -> reqwest::ClientBuilder {
     // Err only means a provider is already installed by an earlier call.
+    // rustls 0.23.48 deprecates the ring provider (no post-quantum); aws-lc-rs would add a C build.
+    #[allow(deprecated)]
     let _ = rustls::crypto::ring::default_provider().install_default();
     reqwest::Client::builder()
 }
