@@ -1617,7 +1617,7 @@ dependencies = [
  "log",
  "md-5",
  "nom 8.0.0",
- "rand 0.10.4",
+ "rand 0.10.5",
  "rangemap",
  "sha2 0.10.9",
  "stringprep",
@@ -2358,9 +2358,9 @@ dependencies = [
 
 [[package]]
 name = "rand"
-version = "0.10.4"
+version = "0.10.5"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "8f6fa277c67e6ea590466f04c3fe82cb509f0864fe470643e5570de9514a9b11"
+checksum = "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7"
 dependencies = [
  "chacha20",
  "getrandom 0.4.3",
@@ -2650,7 +2650,7 @@ dependencies = [
  "open",
  "pdf-extract",
  "pulldown-cmark",
- "rand 0.10.4",
+ "rand 0.10.5",
  "ratatui",
  "ratatui-textarea",
  "reqwest",
@@ -3644,7 +3644,7 @@ dependencies = [
  "http",
  "httparse",
  "log",
- "rand 0.10.4",
+ "rand 0.10.5",
  "sha1",
  "thiserror 2.0.21",
 ]
